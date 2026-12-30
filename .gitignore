@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+out/
+my_character/
+*.moc3
+Live2DCubismCore*
+live2dcubismcore*
